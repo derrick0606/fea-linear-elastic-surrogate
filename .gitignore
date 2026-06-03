@@ -1,0 +1,18 @@
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- Loose CalculiX run artifacts (raw per-sim outputs; not needed to run the demo) ---
+training_data/sim_*
+pre_try.*
+--version.*
+*.12d
+*.cvg
+*.frd
+*.dat
+*.sta
+
+# training_data/simulation_data.parquet is the aggregated dataset — keep it tracked
+!training_data/simulation_data.parquet
